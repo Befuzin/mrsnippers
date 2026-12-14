@@ -1,0 +1,19 @@
+[
+  {
+    "slug": "vide",
+    "name": "Vide",
+    "role": "Edit: role and handle",
+    "bio": "Edit: two or three sentences about who this character is. Keep it spoiler-free, since anyone can read this page.",
+    "accent": "#7fd8e6",
+    "portrait": "vide/portrait.png",
+    "video": "vide/loop.webm",
+    "alt": "A face half in shadow, lit by cyan scanlines, on scratched black film",
+    "credit": "Edit: artist name, or remove this line if the art is yours",
+    "files": [
+      { "path": "vide/vide-pack.zip", "label": "Everything below" },
+      { "path": "vide/vide-sheet.pdf", "label": "Character sheet" },
+      { "path": "vide/portrait.png", "label": "Portrait" },
+      { "path": "vide/vide-token.png", "label": "VTT token" }
+    ]
+  }
+]
